@@ -39,9 +39,9 @@ export default function CityPage() {
     // Handle error and loading states
     if (error) return <div>Failed to load</div>;
     if (!data) return <div>Loading...</div>;
-    if (!data.days || data.days.length === 0) {
-        return <div>Invalid city name</div>; // checking to see if invalid city name entered
-    }
+    // if (!data.days || data.days.length === 0) {
+    //     return <div>Invalid city name</div>; // checking to see if invalid city name entered
+    // }
 
     // If there is data, get the days otherwise an empty array.
     const days = data?.days || [];
