@@ -62,6 +62,10 @@ export default function CityPage() {
                                 tempmin={weather.tempmin}
                                 tempmax={weather.tempmax}
                                 temp={weather.temp}
+                                windspeed={weather.windspeed}
+                                pressure={weather.pressure}
+                                sunrise={weather.sunrise}
+                                sunset={weather.sunset}
                             />
                         )
                     )

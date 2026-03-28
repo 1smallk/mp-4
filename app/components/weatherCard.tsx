@@ -37,6 +37,10 @@ export default function WeatherCard(props:Weather){
             <P>Precip: {props.precip}</P>
             <P>Range: {props.tempmin}°-{props.tempmax}°</P>
             <P>Temp: {props.temp}</P>
+            <P>Windspeed: {props.windspeed}</P>
+            <P>Pressure: {props.pressure}</P>
+            <P>Sunrise: {props.sunrise}</P>
+            <P>Sunset: {props.sunset}</P>
         </WeatherCardWrapper>
     )
 }

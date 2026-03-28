@@ -6,4 +6,8 @@ export type Weather={
     temp: string;
     tempmin: string;
     tempmax: string;
+    windspeed: string;
+    pressure: string;
+    sunrise: string;
+    sunset: string;
 }
